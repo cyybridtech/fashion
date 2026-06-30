@@ -1,0 +1,73 @@
+
+> react-vite-tailwind@0.0.0 dev
+> vite
+
+
+  VITE v7.3.2  ready in 396 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+1:42:28 AM [vite] (client) ✨ new dependencies optimized: react-dom/client, framer-motion, lucide-react, recharts
+1:42:28 AM [vite] (client) ✨ optimized dependencies changed. reloading
+1:43:35 AM [vite] (client) hmr update /src/index.css, /src/components/SystemConsole.tsx, /src/components/SellerDashboard.tsx
+1:43:38 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:43:38 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:44:32 AM [vite] (client) hmr update /src/App.tsx, /src/index.css
+1:44:42 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:44:42 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:46:11 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:46:11 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:47:35 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:47:35 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:49:23 AM [vite] (client) hmr update /src/App.tsx, /src/index.css
+1:49:34 AM [vite] (client) ✨ new dependencies optimized: @react-three/fiber, @react-three/drei, three, @react-three/cannon
+1:49:34 AM [vite] (client) ✨ optimized dependencies changed. reloading
+1:49:36 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:49:36 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:50:03 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:50:03 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:51:52 AM [vite] (client) hmr update /src/index.css, /src/components/PatternMaker/Visualizer3D.tsx
+1:52:08 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+1:52:08 AM [vite] http proxy error: /api/products
+AggregateError [ECONNREFUSED]:
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
