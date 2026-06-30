@@ -15,6 +15,7 @@ import BuyerDashboard from './components/BuyerDashboard';
 import AdminPanel from './components/AdminPanel';
 import SystemConsole from './components/SystemConsole';
 import AuthModal from './components/AuthModal';
+import PatternMakerApp from './components/PatternMaker/PatternMakerApp';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { initializePaystackPayment } from './services/paystackService';
 import { api } from './services/api';
@@ -337,6 +338,10 @@ function UniMartApp() {
           />
         )}
 
+        {currentTab === 'pattern-maker' && (
+          <PatternMakerApp />
+        )}
+
         {currentTab === 'buyer' && (
           <>
             {user ? (
@@ -426,9 +431,17 @@ function UniMartApp() {
               </p>
             </div>
           </div>
-          <div className="flex items-center gap-2">
-            <ShieldX className="h-4 w-4 text-emerald-500" />
-            <span className="text-xs text-slate-500">Secure Peer-to-Peer Transactions</span>
+          <div className="flex items-center gap-4">
+            <button
+              onClick={() => setCurrentTab('pattern-maker')}
+              className="bg-indigo-600/10 hover:bg-indigo-600/20 text-indigo-400 text-[10px] font-black uppercase tracking-widest px-4 py-2 rounded-xl border border-indigo-500/20 transition-all cursor-pointer"
+            >
+              Launch Digital Atelier
+            </button>
+            <div className="flex items-center gap-2">
+              <ShieldX className="h-4 w-4 text-emerald-500" />
+              <span className="text-xs text-slate-500">Secure Peer-to-Peer Transactions</span>
+            </div>
           </div>
         </div>
       </footer>
